@@ -1,4 +1,1 @@
-# |source| this file
-
-set -ex
-./build.sh
+#!/bin/bash
